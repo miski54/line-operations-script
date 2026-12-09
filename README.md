@@ -8,8 +8,9 @@ Line Operations Script is an AutoHotKey script that adds these features:
 - Copy current line
 - Cut current line
 - Delete current line
-- go to the begining of current line (for those who don't have the Home key on their keyboard)
-- go to the end of current line (for those who don't have the End key on their keyboard)
+- Select whole current line
+- Go to the begining of current line (for those who don't have the Home key on their keyboard)
+- Go to the end of current line (for those who don't have the End key on their keyboard)
 
 ![til](./showcase.gif)
 
@@ -41,6 +42,7 @@ These are all the default key combinations built into the program:
 - <kbd>Alt+-</kbd> to copy current line
 - <kbd>Alt+.</kbd> to cut current line
 - <kbd>Alt+,</kbd> to delete current line
+- <kbd>Ctrl+Alt+X</kbd> Select the whole current line
 - <kbd>Ctrl+Alt+A</kbd> to go to the begining of current line (press the Home key)
 - <kbd>Ctrl+Alt+S</kbd> to go to the end of current line (press the End key)
 - <kbd>Ctrl+Shift+Alt+Enter</kbd> Exit the script
