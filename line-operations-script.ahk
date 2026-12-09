@@ -1,3 +1,5 @@
+#Requires AutoHotkey v2.0
+
 ; The comments in this file are for those who are interested in how this program works.
 ; Feel free to change the keybinds however you like in your local file.
 
@@ -13,7 +15,7 @@ Loop Read, keyComboFile, "UTF-8" {
     if (A_Index < 4) {
         continue
     }
-    if (A_Index > 13) {
+    if (A_Index > 14) {
         break
     }
     
@@ -25,7 +27,7 @@ Loop Read, keyComboFile, "UTF-8" {
 }
 
 
-if (keyCombo.Length >= 10) {
+if (keyCombo.Length >= 11) {
     Hotkey(keyCombo[1], newLineDown)
     Hotkey(keyCombo[2], newLineUp)
     Hotkey(keyCombo[3], deleteLineDown)
@@ -34,12 +36,14 @@ if (keyCombo.Length >= 10) {
     Hotkey(keyCombo[5], copyLine)
     Hotkey(keyCombo[6], cutLine)
     Hotkey(keyCombo[7], deleteLine)
+    Hotkey(keyCombo[8], selectLine)
 
-    Hotkey(keyCombo[8], homeKey)
-    Hotkey(keyCombo[9], endKey)
+    Hotkey(keyCombo[9], homeKey)
+    Hotkey(keyCombo[10], endKey)
 
-    Hotkey(keyCombo[10], exitKey)
+    Hotkey(keyCombo[11], exit)
 }
+
 
 
 newLineDown(*) { ; Adds a new blank line under the current line
@@ -70,6 +74,10 @@ deleteLine(*) { ; Delete current line
     Send "{Home}+{End}{Backspace}"
 }
 
+selectLine(*) { ; Select whole current line
+    Send "{Home}+{End}"
+}
+
 
 homeKey(*) { ; Press Home key
     Send "{Home}"
@@ -80,6 +88,6 @@ endKey(*) { ; Press End key
 }
 
 
-exitKey(*) { ; Exit app
-    ExitApp
+exit(*) { ; Exit app
+    ExitApp()
 }

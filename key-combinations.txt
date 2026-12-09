@@ -8,6 +8,7 @@ Change the key combinations to your liking. The program will work with the new c
 !- = Copy current line
 !. = Cut current line
 !, = Delete current line
+^!x = Select whole current line
 !^a = Shortcut for Home key
 !^s = Shortcut for End key
 ^+!Enter = Exit app
