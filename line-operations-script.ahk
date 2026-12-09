@@ -1,4 +1,4 @@
-#Requires AutoHotkey v2.0
+#Requires AutoHotKey v2.0
 
 ; The comments in this file are for those who are interested in how this program works.
 ; Feel free to change the keybinds however you like in your local file.
