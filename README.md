@@ -18,16 +18,23 @@ For example, to add a new blank like below the current line normaly, you would h
 You can setup the script on your device automatically or maunally.
 
 ### Automatically
-Run the [setup.bat](setup.bat) file and you are done. You can also chose to run the script immideatelly to start using the new line options. 
+1. Download [setup.bat](setup.bat), [line-operations-script.exe](line-operations-script.exe) and [key-combinations.txt](key-combinations.txt)
+2. Put the newly downloaded files in the same directory
+3. Run the [setup.bat](setup.bat) file and you are done\
+
+You can also chose to run the script immideatelly to start using the script. 
 
 ### Manually
 To manually setup the script on your device:
-- Press <kbd>Win+R</kbd>
-- Type `shell:startup` and press enter
-- In the folder that poped up, put the [line-operations-script.exe](line-operations-script.exe) or [line-operations-script.ahk](line-operations-script.ahk) (if you have AutoHotKey installed)
-- In your file explorer, navigate to %appdata%
-- Make a new folder and name it `line-operations-script`
-- Put the [key-combinations.txt](key-combinations.txt) file in the newly created folder
+1. Press <kbd>Win+R</kbd>
+2. Type `shell:startup` and press enter
+3. In the folder that poped up, put the [line-operations-script.exe](line-operations-script.exe) or [line-operations-script.ahk](line-operations-script.ahk) (if you have AutoHotKey installed)
+4. In your file explorer, navigate to %appdata%
+5. Make a new folder and name it `line-operations-script`
+6. Put the [key-combinations.txt](key-combinations.txt) file in the newly created folder
+
+
+Now you can start using the script by opening it or rebooting your computer.
 
 ## All default key combinations
 These are all the default key combinations built into the program:
