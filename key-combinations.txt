@@ -9,8 +9,10 @@ Change the key combinations to your liking. The program will work with the new c
 !. = Cut current line
 !, = Delete current line
 ^!x = Select whole current line
+^!s = Select the whole left part of your current line from your mouse cursor
+^+!s = Select the whole right part of your current line from your mouse cursor
 !^a = Shortcut for Home key
-!^s = Shortcut for End key
+!+^a = Shortcut for End key
 ^+!Enter = Exit app
 
 --- Underneath this line, you don't have to change anything ---
@@ -29,6 +31,9 @@ Win (Windows key) = #
 !- = Copy current line
 !. = Cut current line
 !, = Delete current line
+^!x = Select whole current line
+^!s = Select the whole left part of your current line from your mouse cursor
+^+!s = Select the whole right part of your current line from your mouse cursor
 !^a = Shortcut for Home key
-!^s = Shortcut for End key
+!+^a = Shortcut for End key
 ^+!Enter = Exit app

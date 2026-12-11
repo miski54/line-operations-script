@@ -1,16 +1,12 @@
 # Line Operations Script
 
 Line Operations Script is an AutoHotKey script that adds these features:
-- Add a new blank line under the current line
-- Add a new blank line above the current line
-- Remove a blank line under the current line
-- Remove a blank line above the current line
-- Copy current line
-- Cut current line
-- Delete current line
+- Add a new blank line under/above the current line
+- Remove a blank line under/above the current line
+- Copy/Cut/Delete current line
 - Select whole current line
-- Go to the begining of current line (for those who don't have the Home key on their keyboard)
-- Go to the end of current line (for those who don't have the End key on their keyboard)
+- Select the whole left/right part of your current line from your caret (mouse cursor)
+- Go to the begining/end of current line (for those who don't have the Home/End key on their keyboard)
 
 ![til](./showcase.gif)
 
@@ -43,8 +39,10 @@ These are all the default key combinations built into the program:
 - <kbd>Alt+.</kbd> to cut current line
 - <kbd>Alt+,</kbd> to delete current line
 - <kbd>Ctrl+Alt+X</kbd> Select the whole current line
+- <kbd>Ctrl+Alt+D</kbd> Select the whole left part of your current line from your caret (mouse cursor)
+- <kbd>Ctrl+Shift+Alt+D</kbd> Select the whole right part of your current line from your caret (mouse cursor)
 - <kbd>Ctrl+Alt+A</kbd> to go to the begining of current line (press the Home key)
-- <kbd>Ctrl+Alt+S</kbd> to go to the end of current line (press the End key)
+- <kbd>Ctrl+Shift+Alt+A</kbd> to go to the end of current line (press the End key)
 - <kbd>Ctrl+Shift+Alt+Enter</kbd> Exit the script
 
 ## Change the key combinations

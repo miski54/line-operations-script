@@ -63,6 +63,6 @@ if /i "%runOption%"=="y" (
     )
     echo Line operations script started successfully
 ) else (
-    echo Line operations script w asn't started
+    echo Line operations script wasn't started
 )
 pause

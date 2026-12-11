@@ -15,7 +15,7 @@ Loop Read, keyComboFile, "UTF-8" {
     if (A_Index < 4) {
         continue
     }
-    if (A_Index > 14) {
+    if (A_Index > 17) {
         break
     }
     
@@ -27,7 +27,7 @@ Loop Read, keyComboFile, "UTF-8" {
 }
 
 
-if (keyCombo.Length >= 11) {
+if (keyCombo.Length >= 13) {
     Hotkey(keyCombo[1], newLineDown)
     Hotkey(keyCombo[2], newLineUp)
     Hotkey(keyCombo[3], deleteLineDown)
@@ -36,12 +36,15 @@ if (keyCombo.Length >= 11) {
     Hotkey(keyCombo[5], copyLine)
     Hotkey(keyCombo[6], cutLine)
     Hotkey(keyCombo[7], deleteLine)
+
     Hotkey(keyCombo[8], selectLine)
+    Hotkey(keyCombo[9], selectLineLeft)
+    Hotkey(keyCombo[10], selectLineRight)
 
-    Hotkey(keyCombo[9], homeKey)
-    Hotkey(keyCombo[10], endKey)
+    Hotkey(keyCombo[11], homeKey)
+    Hotkey(keyCombo[12], endKey)
 
-    Hotkey(keyCombo[11], exit)
+    Hotkey(keyCombo[13], exit)
 }
 
 
@@ -62,6 +65,7 @@ deleteLineUp(*) { ; Delete the line above the current line
     Send "{Up}{Home}+{End}{Backspace}"
 }
 
+
 copyLine(*) { ; Copy current line
     Send "{Home}+{End}^c{End}"
 }
@@ -74,8 +78,17 @@ deleteLine(*) { ; Delete current line
     Send "{Home}+{End}{Backspace}"
 }
 
+
 selectLine(*) { ; Select whole current line
     Send "{Home}+{End}"
+}
+
+selectLineLeft(*) { ; Select the whole left part of your current line from your mouse cursor
+    Send "+{Home}"
+}
+
+selectLineRight(*) { ; Select the whole right part of your current line from your mouse cursor
+    Send "+{End}"
 }
 
 
