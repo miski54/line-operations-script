@@ -1,6 +1,6 @@
 # Line Operations Script
 
-Line Operations Script is an AutoHotKey script that adds these features:
+Line Operations Script is an AutoHotkey script that adds these features:
 - Add a new blank line under/above the current line
 - Remove a blank line under/above the current line
 - Copy/Cut/Delete current line
@@ -26,13 +26,13 @@ You can also chose to run the script immideatelly to start using the script.
 
 ### Manually
 To manually setup the script on your device:
-1. Press <kbd>Win+R</kbd>
-2. Type `shell:startup` and press enter
-3. In the folder that poped up, put the [line-operations-script.exe](line-operations-script.exe) or [line-operations-script.ahk](line-operations-script.ahk) (if you have AutoHotKey installed)
-4. In your file explorer, navigate to %appdata%
-5. Make a new folder and name it `line-operations-script`
-6. Put the [key-combinations.txt](key-combinations.txt) file in the newly created folder
-
+1. Download AutoHotkey v2.0 from the [official website](https://www.autohotkey.com/)
+2. Press <kbd>Win+R</kbd>
+3. Type `shell:startup` and press enter
+4. In the folder that poped up, put the [line-operations-script.exe](line-operations-script.exe) or [line-operations-script.ahk](line-operations-script.ahk) (if you have AutoHotkey installed)
+5. In your file explorer, navigate to %appdata%
+6. Make a new folder and name it `line-operations-script`
+7. Put the [key-combinations.txt](key-combinations.txt) file in the newly created folder
 
 Now you can start using the script by opening it or rebooting your computer.
 

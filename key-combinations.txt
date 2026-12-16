@@ -16,7 +16,7 @@ Change the key combinations to your liking. The program will work with the new c
 ^+!Enter = Exit app
 
 --- Underneath this line, you don't have to change anything ---
---- Modifier keys in AutoHotKey ---
+--- Modifier keys in AutoHotkey ---
 Shift = +
 Ctrl = ^
 Alt = !
